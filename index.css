@@ -1,0 +1,65 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+header{
+
+    width: 1760px;
+    height: 25px;
+    background-color:#354147;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    align-items: center;
+    
+
+}
+nav ul{
+    display: flex;
+    gap:20px;
+    align-items: center;
+    
+}
+nav ul li{
+    list-style: none;
+}
+#baner{
+    
+    width: 950px;
+    
+    height: calc(100vh - 56px);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+#container{
+    width: 1920px;
+    height: 1200px;
+    background-image: url(image/BG\ Hero.jpg);
+    
+    
+}
+.bannerfull
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+.Secondbaner{
+    background-image: url(image/VG.jpg);
+    width: 1920px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+}
+.contentbanner{
+    background-image: url(image/Content.jpg);
+    width: 1462px;
+    height: 350px;
+}
+
